@@ -1,1 +1,58 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Team Availability Tracker</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Team Availability Tracker</h1>
+            <p>Manage your team's availability in one place.</p>
+        </header>
+
+        <div class="dashboard">
+
+            <div class="summary-card">
+                <h3>Total Members</h3>
+                <h2 id="totalUsers">0</h2>
+            </div>
+
+            <div class="summary-card available-card">
+                <h3>Available</h3>
+                <h2 id="availableUsers">0</h2>
+            </div>
+
+            <div class="summary-card unavailable-card">
+                <h3>Unavailable</h3>
+                <h2 id="unavailableUsers">0</h2>
+            </div>
+
+        </div>
+
+        <section class="team-section">
+
+            <h2>Team Members</h2>
+
+            <div id="userContainer">
+                Loading team members...
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
+
