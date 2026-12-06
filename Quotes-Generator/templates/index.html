@@ -1,1 +1,62 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quote Generator with History</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>✨ Quote Generator</h1>
+
+        <p class="subtitle">
+            Get inspired with a new quote every time!
+        </p>
+
+<div class="quote-card">
+    <h1 id="quoteText">Click the button to generate a quote.</h1>
+    <h3 id="quoteAuthor">- Unknown</h3>
+
+    <button id="generateBtn">
+        Generate New Quote
+    </button>
+</div>
+
+<div class="history-section">
+
+    <div class="history-heading">
+        <h2>Quote History</h2>
+
+        <button id="clearHistoryBtn" class="clear-btn">
+            Clear History
+        </button>
+    </div>
+
+    <div id="historyContainer">
+        No quote history available.
+    </div>
+
+</div>
+
+
+
+    
+
+        <div class="history-section">
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
+
